@@ -874,7 +874,7 @@ export default function ServicePricing() {
                 <span className="price-label">Minor Service</span>
               </div>
               <div className="price-amount">
-                {currentPricing.minor ? `AED ${currentPricing.minor.toLocaleString()}` : 'N/A'}
+                {currentPricing.minor ? `£${currentPricing.minor.toLocaleString()}` : 'N/A'}
               </div>
             </div>
             
@@ -884,17 +884,17 @@ export default function ServicePricing() {
                 <span className="price-label">Major Service</span>
               </div>
               <div className="price-amount">
-                {currentPricing.major ? `AED ${currentPricing.major.toLocaleString()}` : 'N/A'}
+                {currentPricing.major ? `£${currentPricing.major.toLocaleString()}` : 'N/A'}
               </div>
             </div>
           </div>
 
           <div className="pricing-actions">
-            <a href="tel:+97143805515" className="btn-primary">
+            <a href="tel:+442045091163" className="btn-primary">
               <Icon name="phone-alt" size={16} variant="gold" flip={true} />
               Call Now
             </a>
-            <a href="https://wa.me/97143805515" className="btn-secondary" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/442045091163" className="btn-secondary" target="_blank" rel="noopener noreferrer">
               <Icon name="whatsapp" size={16} variant="gold" />
               WhatsApp
             </a>

@@ -65,7 +65,7 @@ export default function WhyChooseUs() {
     {
       icon: 'truck',
       title: 'FREE COLLECTION & DELIVERY',
-      description: 'Complimentary vehicle collection and delivery across Dubai.'
+      description: 'Complimentary vehicle collection and delivery across London.'
     }
   ];
 
@@ -81,7 +81,7 @@ export default function WhyChooseUs() {
       <div className="why-choose-us-content">
         <div className="section-header">
           <h2>WHY CHOOSE US?</h2>
-          <p>With over a decade of dedicated experience, we provide unparalleled expertise and premium service exclusively for Mercedes-Benz owners in Dubai.</p>
+          <p>With over a decade of dedicated experience, we provide unparalleled expertise and premium service exclusively for Mercedes-Benz owners in London.</p>
         </div>
         <div className="features-columns">
           {featureColumns.map((column, columnIndex) => (

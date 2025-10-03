@@ -37,12 +37,12 @@ const Header: React.FC = () => {
           <div className="header-contact">
             <div className="address-container">
               <Icon name="location-dot" size={16} />
-              <span>Al Manara St, Al Quoz, Dubai</span>
+              <span>71-75, Shelton Street, Covent Garden, London, WC2H 9JQ</span>
             </div>
             <div className="contact-buttons">
-              <a href="tel:+97143805515" className="contact-btn phone-btn">
+              <a href="tel:+442045091163" className="contact-btn phone-btn">
                 <Icon name="phone" size={16} />
-                <span>+971 4 380 5515</span>
+                <span>+44 2045091163</span>
               </a>
               {/* Hamburger replaces WhatsApp icon on mobile */}
               <button
@@ -81,13 +81,13 @@ const Header: React.FC = () => {
           <Link href="/service-contracts/" className="nav-link" onClick={() => setMobileOpen(false)}>Service Contracts</Link>
           <Link href="/contact/" className="nav-link" onClick={() => setMobileOpen(false)}>Contact</Link>
           <div className="mobile-contact-info">
-            <a href="tel:+97143805515" className="contact-btn phone-btn">
+            <a href="tel:+442045091163" className="contact-btn phone-btn">
               <Icon name="phone" size={16} />
-              <span>+971 4 380 5515</span>
+              <span>+44 2045091163</span>
             </a>
             <div className="address">
               <Icon name="location-dot" size={16} />
-              <span>Al Manara St, Al Quoz, Dubai</span>
+              <span>71-75, Shelton Street, Covent Garden, London, WC2H 9JQ</span>
             </div>
           </div>
         </nav>

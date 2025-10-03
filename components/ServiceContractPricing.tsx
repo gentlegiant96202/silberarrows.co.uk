@@ -589,7 +589,7 @@ const contractPricingData: ContractPricingData[] = [
 
 const formatPrice = (price: number | null): string => {
   if (price === null) return 'N/A';
-  return `AED ${price.toLocaleString()}`;
+  return `£${price.toLocaleString()}`;
 };
 
 export default function ServiceContractPricing() {

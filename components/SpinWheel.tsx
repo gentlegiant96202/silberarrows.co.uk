@@ -87,7 +87,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
   const [userData, setUserData] = useState<UserData>({
     name: '',
     phone: '',
-    countryCode: '+971'
+    countryCode: '+44'
   });
 
   const [message, setMessage] = useState('');
@@ -207,7 +207,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
       setUserData({
         name: '',
         phone: '',
-        countryCode: '+971'
+        countryCode: '+44'
       });
       setMessage('');
       setShowExpandableForm(false); // Don't show expandable form when opening
@@ -246,7 +246,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
       return false;
     }
     if (!/^\d{7,15}$/.test(userData.phone.trim())) {
-      setMessage('Enter a valid UAE WhatsApp number (digits only).');
+      setMessage('Enter a valid UK WhatsApp number (digits only).');
       return false;
     }
     return true;
@@ -265,7 +265,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
       setMessage('🎉 Processing your claim, please wait...');
 
       // Track prize claim conversion
-      console.log('🎯 TRACKING: Prize claimed -', wheelState.currentPrize, 'AED');
+      console.log('🎯 TRACKING: Prize claimed -', wheelState.currentPrize, 'GBP');
       trackConversion.spinWheelClaim(wheelState.currentPrize);
 
       try {
@@ -275,7 +275,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
           data: {
             name: wheelState.userName.toUpperCase(),
             mobile: wheelState.userPhoneFull,
-            prize: `${wheelState.currentPrize} AED Gift Card`
+            prize: `${wheelState.currentPrize} GBP Gift Card`
           }
         };
 
@@ -292,12 +292,12 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
         }
 
         console.log('✅ Webhook sent successfully');
-        setMessage(`🎉 Congratulations! You've claimed AED ${wheelState.currentPrize}! Confirmation will be sent on WhatsApp. 🎉`);
+        setMessage(`🎉 Congratulations! You've claimed £${wheelState.currentPrize}! Confirmation will be sent on WhatsApp. 🎉`);
 
       } catch (error: unknown) {
         const err = error as Error;
         console.error('❌ Failed to process claim:', err);
-        setMessage(`🎉 Congratulations! You've claimed AED ${wheelState.currentPrize}! (Note: There may be a delay in confirmation) 🎉`);
+        setMessage(`🎉 Congratulations! You've claimed £${wheelState.currentPrize}! (Note: There may be a delay in confirmation) 🎉`);
       }
     }
   };
@@ -569,7 +569,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
         const spinsRemaining = prev.maxSpins - prev.currentSpin;
 
       if (isLastSpin) {
-          setMessage(`Final spin! You won AED ${finalPrizeAmount}! This is your final prize.`);
+          setMessage(`Final spin! You won £${finalPrizeAmount}! This is your final prize.`);
           return {
           ...prev,
           isSpinning: false,
@@ -579,7 +579,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
           idleRotation: finalPosition
           };
       } else {
-          setMessage(`You won AED ${finalPrizeAmount}! You have ${spinsRemaining} ${spinsRemaining === 1 ? 'spin' : 'spins'} left.`);
+          setMessage(`You won £${finalPrizeAmount}! You have ${spinsRemaining} ${spinsRemaining === 1 ? 'spin' : 'spins'} left.`);
           return {
           ...prev,
           isSpinning: false,
@@ -1389,7 +1389,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
             </div>
             {wheelState.currentPrize && (
               <div className="current-prize">
-                Current Prize: AED {wheelState.currentPrize}
+                Current Prize: £{wheelState.currentPrize}
               </div>
             )}
             </div>
@@ -1465,7 +1465,7 @@ export default function SpinWheel({ isOpen, onClose }: SpinWheelProps) {
                         : '0 1px 3px rgba(0,0,0,0.8)'
                     }}
                   >
-                    AED {amount}
+                    £{amount}
                   </span>
                 </div>
               );

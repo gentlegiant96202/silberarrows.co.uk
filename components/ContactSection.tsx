@@ -28,8 +28,8 @@ export default function ContactSection() {
       icon: 'phone-alt',
       title: 'Call Us Today',
       description: 'For immediate assistance',
-      actionText: '+971 4 380 5515',
-      actionLink: 'tel:+97143805515',
+      actionText: '+44 2045091163',
+      actionLink: 'tel:+442045091163',
       actionIcon: 'phone-alt',
       flip: true
     },
@@ -39,7 +39,7 @@ export default function ContactSection() {
       title: 'WhatsApp',
       description: 'Quick service enquiries',
       actionText: 'Start Chat',
-      actionLink: 'https://wa.me/97143805515',
+      actionLink: 'https://wa.me/442045091163',
       actionIcon: 'whatsapp',
       isExternal: true
     }
@@ -67,13 +67,13 @@ export default function ContactSection() {
       isExternal: true
     },
     {
-      href: 'tel:+97143805515',
+      href: 'tel:+442045091163',
       icon: 'phone',
       text: 'Call',
       variant: 'gold' as const
     },
     {
-      href: 'https://wa.me/97143805515',
+      href: 'https://wa.me/442045091163',
       icon: 'whatsapp',
       text: 'WhatsApp',
       variant: 'gold' as const,
@@ -86,7 +86,7 @@ export default function ContactSection() {
       <div className="contact-content">
         <div className="contact-header">
           <h2>CONTACT US</h2>
-          <p>Get in touch with Dubai&apos;s trusted Mercedes-Benz specialists</p>
+          <p>Get in touch with London&apos;s trusted Mercedes-Benz specialists</p>
         </div>
         
         <div className="contact-grid">
@@ -133,8 +133,8 @@ export default function ContactSection() {
           <div className="contact-map">
             <div className="map-container">
               <img
-                src="/assets/images/al-manara-location.webp"
-                alt="SilberArrows Mercedes-Benz Service Location - Al Manara Street, Al Quoz, Dubai"
+                src="/assets/images/covent-garden-location.webp"
+                alt="SilberArrows Mercedes-Benz Service Location - 71-75, Shelton Street, Covent Garden, London, WC2H 9JQ"
                 width="800"
                 height="600"
                 style={{ 
@@ -151,7 +151,7 @@ export default function ContactSection() {
                     <Icon name="location-dot" size={24} variant="gold" />
                   </div>
                   <h4>Visit Our Workshop</h4>
-                  <p>Al Manara Street, Al Quoz<br />Dubai, United Arab Emirates</p>
+                  <p>71-75, Shelton Street<br />Covent Garden, London, WC2H 9JQ</p>
                   <div className="overlay-actions">
                     {mapOverlayActions.map((action, index) => (
                       <a 

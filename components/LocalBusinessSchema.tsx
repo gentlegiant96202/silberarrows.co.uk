@@ -6,23 +6,24 @@ export default function LocalBusinessSchema() {
     "@type": "AutomotiveServiceCenter",
     "name": "SilberArrows",
     "alternateName": "SilberArrows Mercedes-Benz Service",
-    "description": "Dubai's trusted independent Mercedes-Benz specialists since 2011. Expert maintenance, repair & diagnostics at Al Quoz with genuine parts and factory standards.",
+    "description": "London's trusted independent Mercedes-Benz specialists since 2011. Expert maintenance, repair & diagnostics at Covent Garden with genuine parts and factory standards.",
     "url": "https://mercedes-benz.silberarrows.com",
     "logo": "https://mercedes-benz.silberarrows.com/assets/icons/logo.svg",
-    "image": "https://mercedes-benz.silberarrows.com/assets/images/al-manara-location.webp",
-    "telephone": "+971-4-380-5515",
+    "image": "https://mercedes-benz.silberarrows.com/assets/images/covent-garden-location.webp",
+    "telephone": "+44 2045091163",
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Al Manara Street",
-      "addressLocality": "Al Quoz",
-      "addressRegion": "Dubai",
-      "addressCountry": "AE"
+      "streetAddress": "71-75, Shelton Street",
+      "addressLocality": "Covent Garden",
+      "addressRegion": "London",
+      "addressCountry": "GB",
+      "postalCode": "WC2H 9JQ"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "25.1459942",
-      "longitude": "55.2304157"
+      "latitude": "51.5074",
+      "longitude": "-0.1278"
     },
     "openingHoursSpecification": [
       {
@@ -49,8 +50,8 @@ export default function LocalBusinessSchema() {
       "@type": "GeoCircle",
       "geoMidpoint": {
         "@type": "GeoCoordinates",
-        "latitude": "25.1459942",
-        "longitude": "55.2304157"
+        "latitude": "51.5074",
+        "longitude": "-0.1278"
       },
       "geoRadius": "50000"
     },
@@ -121,7 +122,7 @@ export default function LocalBusinessSchema() {
     },
     "additionalType": "https://schema.org/CarRepair",
     "sameAs": [
-      "https://wa.me/97143805515"
+      "https://wa.me/442045091163"
     ]
   };
 

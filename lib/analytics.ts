@@ -32,7 +32,7 @@ export const trackConversion = {
     gtag('event', 'conversion', {
       send_to: 'AW-CONVERSION_ID/phone-call',
       value: 50.0,
-      currency: 'AED'
+      currency: 'GBP'
     });
   },
 
@@ -47,7 +47,7 @@ export const trackConversion = {
     gtag('event', 'conversion', {
       send_to: 'AW-CONVERSION_ID/whatsapp-contact',
       value: 30.0,
-      currency: 'AED'
+      currency: 'GBP'
     });
   },
 
@@ -62,7 +62,7 @@ export const trackConversion = {
     gtag('event', 'conversion', {
       send_to: 'AW-CONVERSION_ID/contact-form',
       value: 75.0,
-      currency: 'AED'
+      currency: 'GBP'
     });
   },
 
@@ -71,7 +71,7 @@ export const trackConversion = {
     gtag('event', 'page_view', {
       event_category: 'service',
       event_label: serviceName,
-      page_title: `${serviceName} - Mercedes Service Dubai`
+      page_title: `${serviceName} - Mercedes Service London`
     });
   },
 
@@ -86,7 +86,7 @@ export const trackConversion = {
     gtag('event', 'conversion', {
       send_to: 'AW-CONVERSION_ID/quote-request',
       value: 100.0,
-      currency: 'AED'
+      currency: 'GBP'
     });
   },
 
@@ -110,7 +110,7 @@ export const trackConversion = {
     gtag('event', 'conversion', {
       send_to: 'AW-CONVERSION_ID/prize-claim',
       value: prizeValue,
-      currency: 'AED'
+      currency: 'GBP'
     });
   }
 };
@@ -128,7 +128,7 @@ export const trackServiceContract = (contractType: string, value: number) => {
   gtag('event', 'purchase', {
     transaction_id: `contract_${Date.now()}`,
     value: value,
-    currency: 'AED',
+    currency: 'GBP',
     items: [{
       item_id: contractType,
       item_name: `Mercedes Service Contract - ${contractType}`,

@@ -31,7 +31,7 @@ export function HeroSection() {
           <img src="/assets/icons/silberarrows-logo.png" alt="Silver Arrows Logo" className="hero-logo-img" width="300" height="90" />
         </div>
         <div className="hero-tagline">Exclusive Automotive Excellence</div>
-        <h1 className="hero-title">Independent<br /><span>Mercedes-Benz</span><br />Service Centre<br />in Dubai</h1>
+        <h1 className="hero-title">Independent<br /><span>Mercedes-Benz</span><br />Service Centre<br />in London</h1>
         <p className="hero-subtitle">Exclusively Servicing Mercedes-Benz Only.<br />Our trusted name ensures a service record from us<br />retains your vehicle&apos;s value.</p>
         
         <div className="hero-cta-container" onClick={handleClickOutside}>
@@ -50,11 +50,11 @@ export function HeroSection() {
             className={`hero-contact-actions ${showContactActions ? 'active' : ''}`}
             onClick={(e) => e.stopPropagation()}
           >
-            <a href="tel:+97143805515" className="hero-action">
+            <a href="tel:+442045091163" className="hero-action">
               <Icon name="phone" size={18} />
-              <span>+971 4 380 5515</span>
+              <span>+44 2045091163</span>
             </a>
-            <a href="https://wa.me/97143805515" className="hero-action">
+            <a href="https://wa.me/442045091163" className="hero-action">
               <Icon name="whatsapp" size={18} />
               <span>WhatsApp Us</span>
             </a>

@@ -6,12 +6,12 @@ import ServiceContracts from '../../components/ServiceContracts';
 import ContactSection from '../../components/ContactSection';
 
 export const metadata: Metadata = {
-  title: 'Mercedes-Benz Service Contracts Dubai | SilberArrows Maintenance Plans',
-  description: 'Affordable Mercedes-Benz service contracts in Dubai. Comprehensive maintenance plans for A, B, C, E, S-Class & more. Save money with SilberArrows service packages in Al Quoz.',
-  keywords: 'Mercedes service contracts Dubai, Mercedes maintenance plans, Mercedes service packages Dubai, A-Class service plan, C-Class maintenance contract, E-Class service Dubai',
+  title: 'Mercedes-Benz Service Contracts London | SilberArrows Maintenance Plans',
+  description: 'Affordable Mercedes-Benz service contracts in London. Comprehensive maintenance plans for A, B, C, E, S-Class & more. Save money with SilberArrows service packages in Covent Garden.',
+  keywords: 'Mercedes service contracts London, Mercedes maintenance plans, Mercedes service packages London, A-Class service plan, C-Class maintenance contract, E-Class service London',
   openGraph: {
-    title: 'Mercedes-Benz Service Contracts Dubai | SilberArrows Maintenance Plans',
-    description: 'Affordable Mercedes-Benz service contracts and maintenance plans in Dubai. Save money with professional service packages.',
+    title: 'Mercedes-Benz Service Contracts London | SilberArrows Maintenance Plans',
+    description: 'Affordable Mercedes-Benz service contracts and maintenance plans in London. Save money with professional service packages.',
     url: 'https://mercedes-benz.silberarrows.com/service-contracts',
   },
 };

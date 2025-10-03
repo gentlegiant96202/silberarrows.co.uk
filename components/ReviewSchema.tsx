@@ -86,7 +86,7 @@ export default function ReviewSchema({ reviews = [], aggregateRating }: ReviewSc
 //     {
 //       author: "Sarah Mohammed", 
 //       rating: 5,
-//       reviewText: "Best independent Mercedes service in Dubai. Highly recommended!",
+//       reviewText: "Best independent Mercedes service in London. Highly recommended!",
 //       datePublished: "2024-01-10"
 //     }
 //   ]}

@@ -123,7 +123,7 @@ const Footer: React.FC = () => {
       <div className="mobile-footer" style={{ height: '80px', minHeight: '80px' }}>
         <div className="footer-content">
           <div className="footer-actions">
-            <a href="tel:+97143805515" className="footer-action">
+            <a href="tel:+442045091163" className="footer-action">
               <Icon name="phone" size={20} variant="white" />
               <span>Call Now</span>
             </a>
@@ -149,7 +149,7 @@ const Footer: React.FC = () => {
               <span>Spin to Win</span>
             </button>
             
-            <a href="https://wa.me/97143805515" className="footer-action">
+            <a href="https://wa.me/442045091163" className="footer-action">
               <Icon name="whatsapp" size={20} variant="white" />
               <span>WhatsApp</span>
             </a>

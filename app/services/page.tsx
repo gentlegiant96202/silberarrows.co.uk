@@ -5,12 +5,12 @@ import Footer from '../../components/Footer';
 import ServicesSection from '../../components/ServicesSection';
 
 export const metadata: Metadata = {
-  title: 'Mercedes-Benz Services Dubai | SilberArrows Al Quoz | Expert Maintenance',
-  description: 'Complete Mercedes-Benz services in Dubai - maintenance, diagnostics, brake service, A/C repair, engine service, suspension & more. Professional Mercedes specialists at Al Quoz.',
-  keywords: 'Mercedes-Benz services Dubai, Mercedes maintenance Dubai, Mercedes diagnostics, Mercedes brake service Dubai, Mercedes A/C repair, engine service Al Quoz, suspension repair',
+  title: 'Mercedes-Benz Services London | SilberArrows Covent Garden | Expert Maintenance',
+  description: 'Complete Mercedes-Benz services in London - maintenance, diagnostics, brake service, A/C repair, engine service, suspension & more. Professional Mercedes specialists at Covent Garden.',
+  keywords: 'Mercedes-Benz services London, Mercedes maintenance London, Mercedes diagnostics, Mercedes brake service London, Mercedes A/C repair, engine service Covent Garden, suspension repair',
   openGraph: {
-    title: 'Mercedes-Benz Services Dubai | SilberArrows Al Quoz',
-    description: 'Complete Mercedes-Benz services in Dubai - maintenance, diagnostics, repairs by expert specialists.',
+    title: 'Mercedes-Benz Services London | SilberArrows Covent Garden',
+    description: 'Complete Mercedes-Benz services in London - maintenance, diagnostics, repairs by expert specialists.',
     url: 'https://mercedes-benz.silberarrows.com/services',
   },
 };

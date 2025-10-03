@@ -13,29 +13,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   
   if (!service) {
     return {
-      title: 'Service Not Found | SilberArrows Dubai',
+      title: 'Service Not Found | SilberArrows London',
       description: 'The requested Mercedes-Benz service was not found.'
     };
   }
 
   const serviceKeywords: Record<string, string> = {
-    'scheduled-maintenance': 'Mercedes scheduled maintenance Dubai, Service A Service B Dubai, Mercedes maintenance Al Quoz, official Mercedes service schedule',
-    'diagnostics': 'Mercedes diagnostics Dubai, XENTRY diagnosis, Mercedes computer diagnostics, fault code reading Dubai, Mercedes ECU programming',
-    'brake-service': 'Mercedes brake service Dubai, brake pad replacement, brake disc service, Mercedes brake repair Al Quoz, brake system maintenance',
-    'air-conditioning': 'Mercedes A/C service Dubai, air conditioning repair, Mercedes climate control, A/C gas refill Dubai, cooling system service',
-    'engine-service': 'Mercedes engine service Dubai, engine repair, Mercedes engine diagnostics, engine oil service, timing chain service Dubai',
-    'suspension-repair': 'Mercedes suspension repair Dubai, shock absorber replacement, strut service, Mercedes suspension Dubai, air suspension repair',
-    'detailing': 'Mercedes detailing Dubai, car detailing Al Quoz, Mercedes cleaning service, paint protection, interior detailing Dubai',
-    'tyres-wheels': 'Mercedes tyre service Dubai, wheel alignment, tyre replacement, Mercedes rim repair, wheel balancing Dubai'
+    'scheduled-maintenance': 'Mercedes scheduled maintenance London, Service A Service B London, Mercedes maintenance Covent Garden, official Mercedes service schedule',
+    'diagnostics': 'Mercedes diagnostics London, XENTRY diagnosis, Mercedes computer diagnostics, fault code reading London, Mercedes ECU programming',
+    'brake-service': 'Mercedes brake service London, brake pad replacement, brake disc service, Mercedes brake repair Covent Garden, brake system maintenance',
+    'air-conditioning': 'Mercedes A/C service London, air conditioning repair, Mercedes climate control, A/C gas refill London, cooling system service',
+    'engine-service': 'Mercedes engine service London, engine repair, Mercedes engine diagnostics, engine oil service, timing chain service London',
+    'suspension-repair': 'Mercedes suspension repair London, shock absorber replacement, strut service, Mercedes suspension London, air suspension repair',
+    'detailing': 'Mercedes detailing London, car detailing Covent Garden, Mercedes cleaning service, paint protection, interior detailing London',
+    'tyres-wheels': 'Mercedes tyre service London, wheel alignment, tyre replacement, Mercedes rim repair, wheel balancing London'
   };
 
   return {
-    title: `${service.title} | SilberArrows Mercedes Service Dubai`,
-    description: `Professional ${service.title.toLowerCase()} for Mercedes-Benz in Dubai. ${service.description.substring(0, 120)}... Expert service at Al Quoz.`,
-    keywords: serviceKeywords[slug] || `Mercedes ${slug} Dubai, Mercedes service Al Quoz, SilberArrows`,
+    title: `${service.title} | SilberArrows Mercedes Service London`,
+    description: `Professional ${service.title.toLowerCase()} for Mercedes-Benz in London. ${service.description.substring(0, 120)}... Expert service at Covent Garden.`,
+    keywords: serviceKeywords[slug] || `Mercedes ${slug} London, Mercedes service Covent Garden, SilberArrows`,
     openGraph: {
-      title: `${service.title} | SilberArrows Dubai`,
-      description: `Professional ${service.title.toLowerCase()} for Mercedes-Benz vehicles in Dubai.`,
+      title: `${service.title} | SilberArrows London`,
+      description: `Professional ${service.title.toLowerCase()} for Mercedes-Benz vehicles in London.`,
       url: `https://mercedes-benz.silberarrows.com/services/${slug}`,
     },
   };

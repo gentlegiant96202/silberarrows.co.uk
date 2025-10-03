@@ -6,7 +6,7 @@ export default function OrganizationSchema() {
     "@type": "Organization",
     "name": "SilberArrows",
     "alternateName": "SilberArrows Mercedes-Benz Service",
-    "description": "Independent Mercedes-Benz service center in Dubai specializing in expert maintenance, repair, and diagnostics since 2011.",
+    "description": "Independent Mercedes-Benz service center in London specializing in expert maintenance, repair, and diagnostics since 2011.",
     "url": "https://mercedes-benz.silberarrows.com",
     "logo": {
       "@type": "ImageObject",
@@ -14,26 +14,26 @@ export default function OrganizationSchema() {
       "width": "200",
       "height": "60"
     },
-    "image": "https://mercedes-benz.silberarrows.com/assets/images/al-manara-location.webp",
-    "telephone": "+971-4-380-5515",
-    "email": "info@silberarrows.ae",
+    "image": "https://mercedes-benz.silberarrows.com/assets/images/covent-garden-location.webp",
+        "telephone": "+44 2045091163",
+    "email": "info@silberarrows.co.uk",
     "address": {
       "@type": "PostalAddress", 
-      "streetAddress": "Al Manara Street",
-      "addressLocality": "Al Quoz",
-      "addressRegion": "Dubai",
-      "postalCode": "",
-      "addressCountry": "AE"
+      "streetAddress": "71-75, Shelton Street",
+      "addressLocality": "Covent Garden",
+      "addressRegion": "London",
+      "postalCode": "WC2H 9JQ",
+      "addressCountry": "GB"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "25.1459942",
-      "longitude": "55.2304157"
+      "latitude": "51.5074",
+      "longitude": "-0.1278"
     },
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "+971-4-380-5515",
+        "telephone": "+44 2045091163",
         "contactType": "customer service",
         "availableLanguage": ["English", "Arabic"],
         "hoursAvailable": {
@@ -52,7 +52,7 @@ export default function OrganizationSchema() {
       },
       {
         "@type": "ContactPoint",
-        "url": "https://wa.me/97143805515",
+        "url": "https://wa.me/442045091163",
         "contactType": "customer service",
         "availableLanguage": ["English", "Arabic"]
       }
@@ -66,8 +66,8 @@ export default function OrganizationSchema() {
       "@type": "GeoCircle",
       "geoMidpoint": {
         "@type": "GeoCoordinates",
-        "latitude": "25.1459942",
-        "longitude": "55.2304157"
+        "latitude": "51.5074",
+        "longitude": "-0.1278"
       },
       "geoRadius": "50000"
     },
@@ -80,7 +80,7 @@ export default function OrganizationSchema() {
       "Automotive Service"
     ],
     "sameAs": [
-      "https://wa.me/97143805515"
+      "https://wa.me/442045091163"
     ]
   };
 

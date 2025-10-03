@@ -21,14 +21,14 @@ export default function ServiceContracts() {
     {
       name: 'Standard',
       description: 'Essential maintenance',
-      price: 'AED 2,700',
+      price: '£2,700',
       period: '2 Years / 30,000 km',
       isPremium: false
     },
     {
       name: 'Premium',
       description: 'Comprehensive coverage package',
-      price: 'AED 5,800',
+      price: '£5,800',
       period: '4 Years / 60,000 km',
       isPremium: true
     }

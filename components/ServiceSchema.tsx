@@ -23,27 +23,28 @@ export default function ServiceSchema({
     "provider": {
       "@type": "AutomotiveServiceCenter",
       "name": "SilberArrows",
-      "telephone": "+971-4-380-5515",
+      "telephone": "+44 2045091163",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Al Manara Street",
-        "addressLocality": "Al Quoz", 
-        "addressRegion": "Dubai",
-        "addressCountry": "AE"
+        "streetAddress": "71-75, Shelton Street",
+        "addressLocality": "Covent Garden", 
+        "addressRegion": "London",
+        "addressCountry": "GB",
+        "postalCode": "WC2H 9JQ"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "25.1459942",
-        "longitude": "55.2304157"
+        "latitude": "51.5074",
+        "longitude": "-0.1278"
       }
     },
     "serviceType": "Mercedes-Benz Service",
     "areaServed": {
       "@type": "City",
-      "name": "Dubai",
+      "name": "London",
       "containedInPlace": {
         "@type": "Country",
-        "name": "United Arab Emirates"
+        "name": "United Kingdom"
       }
     },
     "brand": {
@@ -60,7 +61,7 @@ export default function ServiceSchema({
       },
       "areaServed": {
         "@type": "City", 
-        "name": "Dubai"
+        "name": "London"
       }
     }
   };

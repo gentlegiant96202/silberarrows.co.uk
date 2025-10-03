@@ -12,16 +12,16 @@ import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import OrganizationSchema from '../components/OrganizationSchema';
 
 export const metadata: Metadata = {
-  title: 'SilberArrows | Premier Mercedes-Benz Service Center Dubai | Al Quoz',
-  description: 'Dubai\'s trusted independent Mercedes-Benz specialists since 2011. Expert maintenance, repair & diagnostics at Al Quoz. Professional service for all Mercedes models with genuine parts.',
-  keywords: 'SilberArrows, Mercedes-Benz service Dubai, independent Mercedes specialist, Mercedes repair Al Quoz, Mercedes maintenance Dubai, Mercedes diagnostics, genuine parts Dubai',
+  title: 'SilberArrows | Premier Mercedes-Benz Service Center London | Covent Garden',
+  description: 'London\'s trusted independent Mercedes-Benz specialists since 2011. Expert maintenance, repair & diagnostics at Covent Garden. Professional service for all Mercedes models with genuine parts.',
+  keywords: 'SilberArrows, Mercedes-Benz service London, independent Mercedes specialist, Mercedes repair Covent Garden, Mercedes maintenance London, Mercedes diagnostics, genuine parts London',
   openGraph: {
-    title: 'SilberArrows | Premier Mercedes-Benz Service Center Dubai',
-    description: 'Dubai\'s trusted independent Mercedes-Benz specialists since 2011. Expert service in Al Quoz with genuine parts.',
+    title: 'SilberArrows | Premier Mercedes-Benz Service Center London',
+    description: 'London\'s trusted independent Mercedes-Benz specialists since 2011. Expert service in Covent Garden with genuine parts.',
     url: 'https://mercedes-benz.silberarrows.com',
     images: [
       {
-        url: 'https://mercedes-benz.silberarrows.com/assets/images/al-manara-location.webp',
+        url: 'https://mercedes-benz.silberarrows.com/assets/images/covent-garden-location.webp',
         width: 800,
         height: 600,
         alt: 'SilberArrows Mercedes-Benz Service Center',

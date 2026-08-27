@@ -32,7 +32,7 @@ export function HeroSection() {
         </div>
         <div className="hero-tagline">Exclusive Automotive Excellence</div>
         <h1 className="hero-title">Independent<br /><span>Mercedes-Benz</span><br />Service Centre<br />in London</h1>
-        <p className="hero-subtitle">Exclusively Servicing Mercedes-Benz Only.<br />Our trusted name ensures a service record from us<br />retains your vehicle&apos;s value.</p>
+        <p className="hero-subtitle">Worldwide import and export of Mercedes-Benz vehicles.<br />Our trusted name ensures a service record from us<br />retains your vehicle&apos;s value.</p>
         
         <div className="hero-cta-container" onClick={handleClickOutside}>
           <button 
